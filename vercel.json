@@ -1,0 +1,13 @@
+{
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
+  "public": true,
+  "env": {},
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
